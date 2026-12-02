@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maheen Riaz Qureshi | Senior UX Designer &amp; Researcher</title>
+  <meta name="description" content="Senior UX designer and researcher. Research-led, accessible design, built with creativity.">
+
+  <!-- Geist from Google Fonts. Falls back to the system font if it can't load. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Maheen Riaz Qureshi</a>
+    <button class="menu-button" id="menu-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">
+      Menu
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+    </button>
+  </header>
+
+  <!-- MENU OVERLAY -->
+  <div class="menu-overlay" id="menu" role="dialog" aria-modal="true" aria-label="Main menu" hidden>
+    <div class="menu-scrim" data-close-menu></div>
+    <nav class="menu-panel" aria-label="Main">
+      <div class="menu-head">
+        <span class="menu-label">Menu</span>
+        <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+      <ul>
+        <li>
+          <a class="menu-item is-current" href="index.html" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            <span>Home</span>
+            <i class="dot" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="work.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+            <span>Work</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="illustrations.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37-1.34-1.34c-.39-.39-1.02-.39-1.41 0L9 12.25 11.75 15l8.96-8.96c.39-.39.39-1.02 0-1.41z"/></svg>
+            <span>Illustrations</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="resume.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+            <span>Resume</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="#contact" data-close-menu>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>Contact</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+      </ul>
+      <div class="menu-foot">
+        <a href="mailto:maheen.rq@gmail.com">maheen.rq@gmail.com</a>
+        <span>Toronto, Canada</span>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">
+        <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        Senior UX Designer &middot; Toronto, Canada
+      </p>
+      <h1>Research-led UX,<br>accessible for <em>everyone</em>,<br>built with creativity.</h1>
+      <div class="hero-bottom">
+        <p class="intro">I’m Maheen Riaz Qureshi, a designer, artist and thinker. For 8+ years I’ve turned complex problems into clear, usable products across SaaS, Environment Health &amp; Safety and mobility. I back design with research, build accessibility in from the first wireframe, and lead successful projects.</p>
+        <a class="button button-dark" href="work.html">
+          View Some of My Work
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- WHAT I DO -->
+    <section class="section" aria-labelledby="what-i-do">
+      <h2 class="divider" id="what-i-do"><span><b>01</b> What I do</span></h2>
+      <div class="disciplines">
+        <article class="discipline">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11.99 18.54-7.37-5.73L3 14.07l9 7 9-7-1.63-1.27-7.38 5.74zM12 16l7.36-5.73L21 9l-9-7-9 7 1.63 1.27L12 16z"/></svg></span>
+          <h3>UX Design</h3>
+          <p>End-to-end product design: User Journeys, information architecture and polished UI, handed off so developers can build it as designed.</p>
+        </article>
+        <article class="discipline">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></span>
+          <h3>UX Research</h3>
+          <p>Interviews, usability testing and behavioral data that turn assumptions into decisions the whole team can stand behind.</p>
+        </article>
+        <article class="discipline">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></svg></span>
+          <h3>AI Design-to-Develop</h3>
+          <p>Prototypes, specs and front-end-ready handoff built with AI tools, so ideas reach working code sooner and with fewer surprises.</p>
+        </article>
+        <article class="discipline">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/></svg></span>
+          <h3>Accessibility Advocate</h3>
+          <p>Inclusive by default: contrast, keyboard and screen-reader support, clear language, and accessibility raised early, not retrofitted.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section" aria-labelledby="selected-work">
+      <p class="divider" aria-hidden="true"><span><b>02</b> Selected work</span></p>
+      <div class="section-head">
+        <h2 id="selected-work">Selected work</h2>
+        <a class="text-link" href="work.html">All Projects
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+        </a>
+      </div>
+
+      <div class="work-grid">
+        <!-- Row 1: wide + narrow. Row 2: narrow + wide (classes .wide / .narrow set the column sizes) -->
+        <a class="card wide" href="work.html">
+          <div class="card-media tone-1"><img src="assets/jump-desktop.jpg" alt="Jump Desktop marketing website"></div>
+          <div class="card-meta">
+            <div><h3>Jump Desktop</h3><p>Marketing website &middot; UI/UX</p></div>
+            <span class="arrow-button" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg></span>
+          </div>
+        </a>
+        <a class="card narrow" href="work.html">
+          <div class="card-media tone-2"><img src="assets/saas-product.jpg" alt="SaaS dashboard on a laptop"></div>
+          <div class="card-meta">
+            <div><h3>SaaS Product Strategy &amp; Design</h3><p>UX strategy &middot; SaaS</p></div>
+            <span class="arrow-button" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg></span>
+          </div>
+        </a>
+        <a class="card narrow" href="work.html">
+          <div class="card-media tone-3"><img src="assets/pioneer-auctions.jpg" alt="Pioneer Auctions website and mobile app"></div>
+          <div class="card-meta">
+            <div><h3>Pioneer Auctions Website and Mobile App</h3><p>E-Commerce website &middot; UI/UX</p></div>
+            <span class="arrow-button" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg></span>
+          </div>
+        </a>
+        <a class="card wide" href="work.html">
+          <div class="card-media tone-4"><img src="assets/careem-captain.jpg" alt="Careem Captain mobile app screens"></div>
+          <div class="card-meta">
+            <div><h3>Careem Captain App</h3><p>Mobile app &middot; UX/UI &middot; Incentives, blocking, quality scorecard</p></div>
+            <span class="arrow-button" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- WORKED WITH -->
+    <section class="clients" aria-label="Clients">
+      <p class="label">Worked with</p>
+      <ul>
+        <li>Careem</li>
+        <li>Al Ghurair</li>
+        <li>VentureDive</li>
+        <li>Pioneer Auctions</li>
+        <li>Jump Desktop</li>
+        <li>Intelex Technologies ULC</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- CONTACT + FOOTER -->
+  <div class="contact-wrap">
+    <footer class="contact" id="contact">
+      <p class="label"><b>03</b> Contact</p>
+      <h2>Let’s build something<br><em>everyone</em> can use.</h2>
+      <div class="contact-row">
+        <a class="email" href="mailto:maheen.rq@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          maheen.rq@gmail.com
+        </a>
+        <a class="button button-light" href="mailto:maheen.rq@gmail.com">
+          Start a conversation
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+        </a>
+      </div>
+      <div class="footer-row">
+        <p>&copy; 2026 Maheen Riaz Qureshi</p>
+        <nav aria-label="Footer">
+          <a href="work.html">Work</a>
+          <a href="illustrations.html">Illustrations</a>
+          <a href="resume.html">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="to-top" href="#main">Back to top
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="m4 12 1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
