@@ -22,7 +22,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; } /* keeps anchor targets clear of the sticky header */
 body {
   margin: 0;
   background: var(--bg);
@@ -50,8 +50,10 @@ em { font-style: normal; color: var(--accent); }
 
 /* ---------- NAV ---------- */
 .site-header {
+  position: sticky; top: 0; z-index: 40; /* stays above content, below the menu overlay (50) */
   display: flex; justify-content: space-between; align-items: center;
   padding: 28px var(--page-x);
+  background: var(--bg);
   border-bottom: 1px dashed var(--line);
 }
 .wordmark { font-size: 16px; letter-spacing: 0.02em; text-transform: uppercase; }
