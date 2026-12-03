@@ -36,7 +36,8 @@ h1, h2, h3, p, ul { margin: 0; padding: 0; }
 ul { list-style: none; }
 a { color: inherit; text-decoration: none; }
 svg { fill: currentColor; flex: none; }
-img { display: block; width: 100%; height: 100%; object-fit: cover; }
+img { display: block; max-width: 100%; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; }
 em { font-style: normal; color: var(--accent); }
 
 /* Visible keyboard focus everywhere */
@@ -220,6 +221,7 @@ em { font-style: normal; color: var(--accent); }
   font-size: 36px; font-weight: 500; line-height: 44px; letter-spacing: -0.03em;
   transition: background var(--ease);
 }
+.menu-panel img { flex-shrink: 0; }
 .menu-item > svg:first-child { width: 24px; height: 24px; color: #6b675f; }
 .menu-item span { flex: 1; }
 .menu-item .arrow { width: 22px; height: 22px; color: #b4b0a6; transition: color var(--ease), transform var(--ease); }
