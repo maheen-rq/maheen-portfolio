@@ -22,7 +22,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; } /* keeps anchor targets clear of the sticky header */
 body {
   margin: 0;
   background: var(--bg);
@@ -51,8 +51,10 @@ em { font-style: normal; color: var(--accent); }
 
 /* ---------- NAV ---------- */
 .site-header {
+  position: sticky; top: 0; z-index: 40; /* stays above content, below the menu overlay (50) */
   display: flex; justify-content: space-between; align-items: center;
   padding: 28px var(--page-x);
+  background: var(--bg);
   border-bottom: 1px dashed var(--line);
 }
 .wordmark { font-size: 16px; letter-spacing: 0.02em; text-transform: uppercase; }
@@ -205,35 +207,35 @@ em { font-style: normal; color: var(--accent); }
 .menu-scrim { position: absolute; inset: 0; background: rgba(17, 17, 17, 0.45); animation: fade 200ms ease-out; }
 .menu-panel {
   position: absolute; top: 16px; right: 24px; width: min(480px, calc(100vw - 32px));
+  display: flex; flex-direction: column; gap: 8px;
   background: var(--surface); border: 1px solid var(--border); border-radius: 32px;
   padding: 12px; box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.18);
   animation: drop 250ms ease-out;
 }
+.menu-panel ul { display: flex; flex-direction: column; gap: 8px; }
 .menu-head { display: flex; justify-content: space-between; align-items: center; padding: 8px 8px 16px 20px; }
-.menu-label { font-size: 13px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.menu-label { font-size: 16px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: #6b675f; }
 .menu-close {
   display: inline-flex; padding: 12px; border-radius: 50%; cursor: pointer;
-  background: none; border: 1px solid var(--border); color: var(--ink);
+  background: none; border: 1px solid var(--border);
 }
 .menu-close:hover { background: var(--bg); }
 .menu-item {
-  display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 22px;
-  font-size: 36px; font-weight: 500; line-height: 44px; letter-spacing: -0.03em;
+  display: flex; align-items: center; gap: 16px; padding: 12px 20px; border-radius: 22px;
+  font-size: 24px; font-weight: 400; line-height: 44px; letter-spacing: -0.03em; color: #363434;
   transition: background var(--ease);
 }
 .menu-panel img { flex-shrink: 0; }
-.menu-item > svg:first-child { width: 24px; height: 24px; color: #6b675f; }
 .menu-item span { flex: 1; }
-.menu-item .arrow { width: 22px; height: 22px; color: #b4b0a6; transition: color var(--ease), transform var(--ease); }
+.menu-item .arrow { transition: transform var(--ease); }
 .menu-item:hover { background: var(--bg); }
-.menu-item:hover .arrow { color: var(--ink); transform: translate(2px, -2px); }
-.menu-item.is-current { background: #edeefb; color: var(--accent); }
-.menu-item.is-current > svg:first-child { color: var(--accent); }
-.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.menu-item:hover .arrow { transform: translate(2px, -2px); }
+.menu-item.is-current { background: #edeefb; color: var(--accent); font-weight: 500; }
 .menu-foot {
-  display: flex; justify-content: space-between; gap: 16px; margin: 4px 0 0; padding: 20px 20px 12px;
-  border-top: 1px solid var(--border); font-size: 15px; color: var(--muted);
+  display: flex; justify-content: space-between; gap: 16px; padding: 20px 20px 12px;
+  border-top: 1px solid var(--border); font-size: 15px; color: #6b675f;
 }
+.menu-foot a { font-weight: 500; }
 .menu-foot a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
@@ -257,7 +259,6 @@ em { font-style: normal; color: var(--accent); }
   .clients { flex-direction: column; align-items: flex-start; }
   .contact { padding: 64px 24px 32px; border-radius: 28px; }
   .email { font-size: 22px; }
-  .menu-item { font-size: 28px; line-height: 36px; }
 }
 
 /* Respect people who ask for less motion */
