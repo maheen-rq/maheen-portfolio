@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI/UX Strategy &amp; Design for a SaaS Product | Maheen Riaz Qureshi</title>
+  <meta name="description" content="Case study: UX strategy and UI design for a call center SaaS product.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Maheen Riaz Qureshi</a>
+    <button class="menu-button" id="menu-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">
+      Menu
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+    </button>
+  </header>
+
+  <!-- MENU OVERLAY (Work is marked as current because this page lives under Work) -->
+  <div class="menu-overlay" id="menu" role="dialog" aria-modal="true" aria-label="Main menu" hidden>
+    <div class="menu-scrim" data-close-menu></div>
+    <nav class="menu-panel" aria-label="Main">
+      <div class="menu-head">
+        <span class="menu-label">Menu</span>
+        <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+      <ul>
+        <li>
+          <a class="menu-item" href="index.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            <span>Home</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item is-current" href="work.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+            <span>Work</span>
+            <i class="dot" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="illustrations.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37-1.34-1.34c-.39-.39-1.02-.39-1.41 0L9 12.25 11.75 15l8.96-8.96c.39-.39.39-1.02 0-1.41z"/></svg>
+            <span>Illustrations</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="resume.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+            <span>Resume</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="#contact" data-close-menu>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>Contact</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+      </ul>
+      <div class="menu-foot">
+        <a href="mailto:maheen.rq@gmail.com">maheen.rq@gmail.com</a>
+        <span>Toronto, Canada</span>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="case-hero">
+      <a class="back-link" href="work.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+        All work
+      </a>
+      <div>
+        <p class="label"><b>02</b> Case study</p>
+        <h1 class="case-title">UI/UX Strategy &amp; Design for a SaaS Product</h1>
+      </div>
+      <ul class="tags">
+        <li class="tag">UX strategy</li>
+        <li class="tag">Web &amp; Mobile</li>
+      </ul>
+      <figure class="shot tone-2 shot-hero">
+        <img src="assets/saas-product.jpg" alt="SaaS call center dashboard on a laptop">
+        <span class="shot-label">Add image: hero</span>
+      </figure>
+    </section>
+
+    <!-- INTRO -->
+    <section class="case-intro">
+      <p class="case-quote">“Behind every support call is a real human: answering questions, solving problems, calming nerves.”</p>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>UX Strategist &amp; Support UI Designer</dd></div>
+        <div><dt>Type</dt><dd>UX strategy &middot; Web &amp; Mobile</dd></div>
+        <div><dt>Focus</dt><dd>Research, IA, wireframes and UI design</dd></div>
+      </dl>
+    </section>
+
+    <!-- MY ROLE -->
+    <section class="case-role" aria-labelledby="my-role">
+      <h2 class="divider" id="my-role"><span><b>01</b> My role</span></h2>
+      <ol class="role-list">
+        <li><b>01</b><p>Led the project as both UX strategist and UI designer.</p></li>
+        <li><b>02</b><p>Guided the company in building a product that simplifies daily work for call center agents and helps them work with purpose.</p></li>
+        <li><b>03</b><p>Focused on respecting agents’ time, supporting their performance, and treating them as valued people rather than cogs in a machine.</p></li>
+      </ol>
+    </section>
+
+    <!-- THE PROCESS: left list stays put, images scroll on the right -->
+    <section class="process" aria-labelledby="the-process">
+      <h2 class="divider" id="the-process"><span><b>02</b> The process</span></h2>
+
+      <div class="process-layout">
+
+        <nav class="process-index" aria-label="In this case study">
+          <p class="label">In this case study</p>
+          <ol>
+            <li><a href="#design-process"><b>01</b> Design process</a></li>
+            <li><a href="#ux-research"><b>02</b> UX Research</a></li>
+            <li><a href="#user-journey-map"><b>03</b> User journey map</a></li>
+            <li><a href="#competitive-analysis"><b>04</b> Competitive analysis</a></li>
+            <li><a href="#how-do-we-add-ai"><b>05</b> How do we add AI?</a></li>
+            <li><a href="#wireframes"><b>06</b> Wireframes (approved)</a></li>
+            <li><a href="#final-designs"><b>07</b> Final designs</a></li>
+          </ol>
+        </nav>
+
+        <div class="process-steps">
+
+          <section class="step" id="design-process">
+            <header class="step-head">
+              <h3><b>01</b> Design process</h3>
+              <p>How the work moved from research to approved wireframes.</p>
+            </header>
+            <figure class="shot tone-1">
+              <img src="assets/saas/design-process.jpg" alt="Diagram of the design process">
+              <span class="shot-label">Add image: Design process</span>
+            </figure>
+          </section>
+
+          <section class="step" id="ux-research">
+            <header class="step-head">
+              <h3><b>02</b> UX Research</h3>
+              <p>Expert interviews</p>
+            </header>
+            <figure class="shot tone-3">
+              <img src="assets/saas/ux-research.jpg" alt="Stakeholder interviews: pain points from the customer support lead and billing lead, and the features they requested">
+              <span class="shot-label">Add image: UX Research</span>
+            </figure>
+          </section>
+
+          <section class="step" id="user-journey-map">
+            <header class="step-head">
+              <h3><b>03</b> User journey map</h3>
+              <p>How a support agent’s day unfolds, and where the product can help.</p>
+            </header>
+            <figure class="shot tone-2">
+              <img src="assets/saas/user-journey-map.jpg" alt="User journey map">
+              <span class="shot-label">Add image: User journey map</span>
+            </figure>
+          </section>
+
+          <section class="step" id="competitive-analysis">
+            <header class="step-head">
+              <h3><b>04</b> Competitive analysis</h3>
+              <p>How direct and indirect competitors compare.</p>
+            </header>
+            <figure class="shot tone-4">
+              <img src="assets/saas/competitive-analysis.jpg" alt="Competitive analysis table">
+              <span class="shot-label">Add image: Competitive analysis</span>
+            </figure>
+          </section>
+
+          <section class="step" id="how-do-we-add-ai">
+            <header class="step-head">
+              <h3><b>05</b> How do we add AI?</h3>
+              <p>Based on research into direct and indirect competitors and emerging VoIP trends, I gave strategic recommendations for AI-powered features to strengthen the product and give the company a competitive edge.</p>
+            </header>
+            <figure class="shot tone-3">
+              <img src="assets/saas/ai-recommendations.jpg" alt="AI and automation trends in VoIP">
+              <span class="shot-label">Add image: AI recommendations</span>
+            </figure>
+          </section>
+
+          <section class="step" id="wireframes">
+            <header class="step-head">
+              <h3><b>06</b> Wireframes (approved)</h3>
+            </header>
+            <figure class="figure">
+              <div class="shot tone-2">
+                <img src="assets/saas/wireframes-dashboards.jpg" alt="Wireframes of the dashboards for different users">
+                <span class="shot-label">Add image: Dashboard wireframes</span>
+              </div>
+              <figcaption>Different dashboards based on users</figcaption>
+            </figure>
+            <figure class="figure">
+              <div class="shot tone-4">
+                <img src="assets/saas/wireframes-dialer.jpg" alt="Wireframes of the dialer and call logging">
+                <span class="shot-label">Add image: Dialer wireframes</span>
+              </div>
+              <figcaption>Dialers and call logging</figcaption>
+            </figure>
+          </section>
+
+          <section class="step" id="final-designs">
+            <header class="step-head">
+              <h3><b>07</b> Final designs</h3>
+              <p>The approved designs, screen by screen.</p>
+            </header>
+            <div class="final-grid">
+              <figure class="shot tone-1 span-2">
+                <img src="assets/saas/final-1.jpg" alt="Final design: challenges and scorecard">
+                <span class="shot-label">Add image: Final design 1</span>
+              </figure>
+              <figure class="shot tone-2">
+                <img src="assets/saas/final-2.jpg" alt="Final design: pricing and plans">
+                <span class="shot-label">Add image: Final design 2</span>
+              </figure>
+              <figure class="shot tone-3">
+                <img src="assets/saas/final-3.jpg" alt="Final design: user management">
+                <span class="shot-label">Add image: Final design 3</span>
+              </figure>
+              <figure class="shot tone-4">
+                <img src="assets/saas/final-4.jpg" alt="Final design: dashboard">
+                <span class="shot-label">Add image: Final design 4</span>
+              </figure>
+              <figure class="shot tone-1">
+                <img src="assets/saas/final-5.jpg" alt="Final design: mobile app">
+                <span class="shot-label">Add image: Final design 5</span>
+              </figure>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXT PROJECT -->
+    <section class="next-project" aria-labelledby="next-project">
+      <h2 class="divider" id="next-project"><span><b>03</b> Next project</span></h2>
+      <!-- Replace href="#" with the Jump Desktop page when it exists -->
+      <a class="card" href="#">
+        <div class="card-media tone-1"><img src="assets/jump-desktop.jpg" alt="Jump Desktop marketing website"></div>
+        <div class="card-meta">
+          <div><h3>Jump Desktop: Marketing Website UI/UX Project</h3><p>UI/UX &middot; Web</p></div>
+          <span class="arrow-button" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg></span>
+        </div>
+      </a>
+    </section>
+
+  </main>
+
+  <!-- CONTACT + FOOTER -->
+  <div class="contact-wrap">
+    <footer class="contact" id="contact">
+      <p class="label"><b>04</b> Contact</p>
+      <h2>Let’s build something<br><em>everyone</em> can use.</h2>
+      <div class="contact-row">
+        <a class="email" href="mailto:maheen.rq@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          maheen.rq@gmail.com
+        </a>
+        <a class="button button-light" href="mailto:maheen.rq@gmail.com">
+          Start a conversation
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+        </a>
+      </div>
+      <div class="footer-row">
+        <p>&copy; 2026 Maheen Riaz Qureshi</p>
+        <nav aria-label="Footer">
+          <a href="work.html">Work</a>
+          <a href="illustrations.html">Illustrations</a>
+          <a href="resume.html">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="to-top" href="#main">Back to top
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="m4 12 1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="case-study.js"></script>
+</body>
+</html>
