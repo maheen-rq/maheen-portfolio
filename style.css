@@ -217,16 +217,18 @@ em { font-style: normal; color: var(--accent); }
 .menu-close:hover { background: var(--bg); }
 .menu-item {
   display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 22px;
-  font-size: 36px; font-weight: 500; line-height: 44px; letter-spacing: -0.03em;
+  font-size: 24px; font-weight: 400; line-height: 32px; letter-spacing: -0.02em; color: #222;
   transition: background var(--ease);
 }
-.menu-item > svg:first-child { width: 24px; height: 24px; color: #6b675f; }
+.menu-item > svg:first-child { width: 22px; height: 22px; flex: none; color: #9e9fc2; }
 .menu-item span { flex: 1; }
 .menu-item .arrow { width: 22px; height: 22px; color: #b4b0a6; transition: color var(--ease), transform var(--ease); }
 .menu-item:hover { background: var(--bg); }
 .menu-item:hover .arrow { color: var(--ink); transform: translate(2px, -2px); }
 .menu-item.is-current { background: #edeefb; color: var(--accent); }
 .menu-item.is-current > svg:first-child { color: var(--accent); }
+.menu-panel ul { display: flex; flex-direction: column; gap: 8px; }
+.menu-panel ul { margin: 0 0 8px; padding: 0; list-style: none; }
 .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
 .menu-foot {
   display: flex; justify-content: space-between; gap: 16px; margin: 4px 0 0; padding: 20px 20px 12px;
@@ -255,7 +257,7 @@ em { font-style: normal; color: var(--accent); }
   .clients { flex-direction: column; align-items: flex-start; }
   .contact { padding: 64px 24px 32px; border-radius: 28px; }
   .email { font-size: 22px; }
-  .menu-item { font-size: 28px; line-height: 36px; }
+  .menu-item { font-size: 22px; line-height: 30px; }
 }
 
 /* Respect people who ask for less motion */
