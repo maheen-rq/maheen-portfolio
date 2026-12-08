@@ -421,3 +421,94 @@ em { font-style: normal; color: var(--accent); }
 .case-about { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 0 var(--page-x) 104px; text-align: center; }
 .case-about p { max-width: 760px; font-size: 19px; line-height: 30px; color: var(--muted); }
 .case-about + .process { padding-top: 0; }
+
+
+/* ==========================================================
+   CAREEM INCENTIVES CASE STUDY
+   ========================================================== */
+
+.case-intro-text { max-width: 760px; }
+.case-lead { max-width: 560px; margin-top: 24px; font-size: 18px; line-height: 28px; color: var(--muted); }
+
+/* Results: three numbers in one row, separated by thin lines */
+.case-results { padding: 0 var(--page-x) 104px; }
+.case-results .divider, .case-challenge .divider { margin-bottom: 56px; }
+.results-row { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.result { padding: 48px 40px 48px 0; }
+.result + .result { padding-left: 40px; border-left: 1px solid var(--border); }
+.result-number { font-size: clamp(56px, 6.1vw, 88px); font-weight: 500; line-height: 1; letter-spacing: -0.04em; }
+.result-label { margin-top: 14px; font-size: 18px; line-height: 28px; color: var(--muted); }
+
+/* Challenge */
+.case-challenge { padding: 0 var(--page-x) 104px; }
+.case-challenge .label { margin-bottom: 28px; }
+.statement { max-width: 1120px; font-size: clamp(28px, 3.34vw, 48px); font-weight: 500; line-height: 1.35; letter-spacing: -0.03em; }
+
+/* Left list: group headings */
+.index-group { margin-top: 20px; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.index-group + ol { margin-top: 4px; }
+.process-index .label + .index-group { margin-top: 12px; }
+
+/* User research: a timeline of the three tenure groups */
+.tenure { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.tenure-item { display: flex; flex-direction: column; gap: 16px; }
+.tenure-marker { display: flex; align-items: center; gap: 12px; }
+.tenure-marker::before { content: ""; flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.tenure-marker::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+.tenure-item:last-child .tenure-marker::after { display: none; }
+.tenure-name { display: flex; flex-direction: column; gap: 2px; }
+.tenure-name b { font-size: 20px; font-weight: 500; letter-spacing: -0.015em; }
+.tenure-name span { font-size: 15px; color: var(--muted); }
+.shot-person { width: 197px; max-width: 100%; }
+.shot-person:not(.is-empty) { background: transparent; }
+.shot-person.is-empty { aspect-ratio: 197 / 272; }
+
+.quote-panel { padding: 48px; border-radius: var(--radius-card); background: var(--surface); border: 1px solid var(--border); }
+.quote-panel blockquote { margin: 0; }
+.quote-panel blockquote p { font-size: 36px; font-weight: 500; line-height: 46px; letter-spacing: -0.025em; }
+.quote-panel footer { margin-top: 24px; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+.quote-note { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 18px; line-height: 28px; color: var(--muted); }
+
+/* Insights: numbered rows */
+.insight-list { list-style: none; margin: 0; padding: 0; }
+.insight-list li { display: flex; gap: 32px; padding: 28px 0; border-top: 1px solid var(--border); }
+.insight-list li:last-child { border-bottom: 1px solid var(--border); }
+.insight-list b { flex: none; width: 40px; padding-top: 12px; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; color: var(--accent); }
+.insight-list p { font-size: 28px; line-height: 38px; letter-spacing: -0.03em; }
+
+/* Goal: one large line, centred */
+.goal { align-items: center; gap: 24px; text-align: center; }
+.goal h3 { font-size: 32px; font-weight: 500; letter-spacing: -0.025em; }
+.goal-line { max-width: 760px; font-size: clamp(48px, 6.1vw, 88px); font-weight: 500; line-height: 1.05; letter-spacing: -0.04em; }
+.goal-line span { color: var(--accent); }
+
+/* Callout under the gamification image */
+.callout { display: flex; gap: 20px; align-items: flex-start; padding: 28px 32px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); }
+.callout p { font-size: 20px; line-height: 30px; }
+.callout .callout-label { flex: none; width: 150px; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+
+/* Project learnings */
+.learnings { margin: 0; }
+.learnings > div { display: flex; gap: 40px; padding: 32px 0; border-top: 1px solid var(--border); }
+.learnings > div:last-child { border-bottom: 1px solid var(--border); }
+.learnings dt { flex: none; width: 300px; font-size: 32px; font-weight: 500; line-height: 40px; letter-spacing: -0.025em; }
+.learnings dd { margin: 0; font-size: 24px; line-height: 36px; letter-spacing: -0.015em; color: var(--muted); }
+
+@media (max-width: 1100px) {
+  .tenure { gap: 16px; }
+}
+@media (max-width: 760px) {
+  .case-results, .case-challenge { padding-bottom: 72px; }
+  .results-row { grid-template-columns: 1fr; }
+  .result, .result + .result { padding: 32px 0; border-left: 0; }
+  .result + .result { border-top: 1px solid var(--border); }
+  .tenure { grid-template-columns: 1fr; }
+  .quote-panel { padding: 28px; }
+  .quote-panel blockquote p { font-size: 26px; line-height: 34px; }
+  .insight-list li { gap: 16px; }
+  .insight-list p { font-size: 22px; line-height: 30px; }
+  .callout { flex-direction: column; gap: 12px; }
+  .learnings > div { flex-direction: column; gap: 12px; }
+  .learnings dt { width: auto; font-size: 26px; line-height: 34px; }
+  .learnings dd { font-size: 20px; line-height: 30px; }
+}

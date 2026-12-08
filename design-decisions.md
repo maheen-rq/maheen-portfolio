@@ -30,6 +30,18 @@
 - Images keep their own proportions, in `assets/saas/` (names listed in `saas-case-study.html`). A coloured placeholder shows if a file is missing.
 - On screens under 900px the left list is hidden.
 
+## Careem Incentives case study (`careem-incentives-case-study.html`)
+- Same page template and `case-study.js` as the other case studies, with more content, so it is organised differently:
+  - Results (4.7% / 4.6% / 5.3%) come right after the intro, before the process, so the outcome is seen first. They are not repeated at the end.
+  - The problem statement ("How might Careem...") has its own section.
+  - The left list has group headings (Understand, Explore, Deliver) and six items: User research, Insights, Gamification, Exploration, Final design, Project learnings.
+  - "Goal: Educate. Inform. Motivate." sits between Insights and Gamification with no number and no entry in the left list. Insights stays highlighted while it scrolls past.
+- User research: the three tenure groups sit on a dotted timeline, then a pull quote panel
+- Gamification has a "What didn't work" callout with an indigo bar on the left
+- Images go in `assets/careem/` as .png: `novice`, `midway`, `veterans`, `gamification`, `exploration`, `final-design`. The hero uses `assets/careem-captain.jpg`.
+- Next project card (Blocking Experience) links to `#` until that page exists
+- Still to confirm: role, tags and focus in the intro are my wording
+
 ## Approved
 - Homepage layout and copy as in Figma (Desktop - 1)
 - Intelex Technologies ULC added to "Worked with"

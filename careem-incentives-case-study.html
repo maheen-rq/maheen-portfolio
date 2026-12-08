@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Careem Captain Mobile App: Incentives | Maheen Riaz Qureshi</title>
+  <meta name="description" content="Case study: redesigning the incentives experience in the Careem Captain app.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Maheen Riaz Qureshi</a>
+    <button class="menu-button" id="menu-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">
+      Menu
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+    </button>
+  </header>
+
+  <!-- MENU OVERLAY (Work is marked as current because this page lives under Work) -->
+  <div class="menu-overlay" id="menu" role="dialog" aria-modal="true" aria-label="Main menu" hidden>
+    <div class="menu-scrim" data-close-menu></div>
+    <nav class="menu-panel" aria-label="Main">
+      <div class="menu-head">
+        <span class="menu-label">Menu</span>
+        <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+      <ul>
+        <li>
+          <a class="menu-item" href="index.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            <span>Home</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item is-current" href="work.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+            <span>Work</span>
+            <i class="dot" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="illustrations.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14c-1.66 0-3 1.34-3 3 0 1.31-1.16 2-2 2 .92 1.22 2.49 2 4 2 2.21 0 4-1.79 4-4 0-1.66-1.34-3-3-3zm13.71-9.37-1.34-1.34c-.39-.39-1.02-.39-1.41 0L9 12.25 11.75 15l8.96-8.96c.39-.39.39-1.02 0-1.41z"/></svg>
+            <span>Illustrations</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="resume.html">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+            <span>Resume</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="menu-item" href="#contact" data-close-menu>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>Contact</span>
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+          </a>
+        </li>
+      </ul>
+      <div class="menu-foot">
+        <a href="mailto:maheen.rq@gmail.com">maheen.rq@gmail.com</a>
+        <span>Toronto, Canada</span>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="case-hero">
+      <a class="back-link" href="work.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+        All work
+      </a>
+      <div>
+        <p class="label"><b>03</b> Case study</p>
+        <h1 class="case-title">Careem Captain Mobile App: Incentives</h1>
+      </div>
+      <ul class="tags">
+        <li class="tag">UX strategy</li>
+        <li class="tag">Mobile app</li>
+      </ul>
+      <figure class="shot tone-4 shot-hero">
+        <img src="assets/careem-captain.jpg" alt="Careem Captain app incentives screens">
+        <span class="shot-label">Add image: hero</span>
+      </figure>
+    </section>
+
+    <!-- INTRO -->
+    <section class="case-intro">
+      <div class="case-intro-text">
+        <p class="case-quote">Careem is known for ride-hailing, but the Captain app is what drives the business.</p>
+        <p class="case-lead">The incentives feature exists to increase captain engagement and encourage more rides and earnings.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Role</dt><dd>UI/UX Designer</dd></div>
+        <div><dt>Type</dt><dd>UX strategy &middot; Mobile app</dd></div>
+        <div><dt>Focus</dt><dd>Research, ideation and UI design</dd></div>
+      </dl>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="case-results" aria-labelledby="results">
+      <h2 class="divider" id="results"><span><b>01</b> Results at a glance</span></h2>
+      <div class="results-row">
+        <div class="result"><p class="result-number">4.7%</p><p class="result-label">Available hours increased</p></div>
+        <div class="result"><p class="result-number">4.6%</p><p class="result-label">Trips per captain increased</p></div>
+        <div class="result"><p class="result-number">5.3%</p><p class="result-label">Participation increased</p></div>
+      </div>
+    </section>
+
+    <!-- CHALLENGE -->
+    <section class="case-challenge" aria-labelledby="challenge">
+      <h2 class="divider" id="challenge"><span><b>02</b> The challenge</span></h2>
+      <p class="label">Problem statement</p>
+      <p class="statement">“How might Careem motivate captains to take more rides and use the incentives program more efficiently, with better information?”</p>
+    </section>
+
+    <!-- THE PROCESS: left list stays put, content scrolls on the right -->
+    <section class="process" aria-labelledby="the-process">
+      <h2 class="divider" id="the-process"><span><b>03</b> The process</span></h2>
+
+      <div class="process-layout">
+
+        <nav class="process-index" aria-label="In this case study">
+          <p class="label">In this case study</p>
+          <p class="index-group">Understand</p>
+          <ol>
+            <li><a href="#user-research"><b>01</b> User research</a></li>
+            <li><a href="#insights"><b>02</b> Insights</a></li>
+          </ol>
+          <p class="index-group">Explore</p>
+          <ol>
+            <li><a href="#gamification"><b>03</b> Gamification</a></li>
+            <li><a href="#exploration"><b>04</b> Exploration</a></li>
+          </ol>
+          <p class="index-group">Deliver</p>
+          <ol>
+            <li><a href="#final-design"><b>05</b> Final design</a></li>
+            <li><a href="#project-learnings"><b>06</b> Project learnings</a></li>
+          </ol>
+        </nav>
+
+        <div class="process-steps">
+
+          <section class="step" id="user-research">
+            <header class="step-head">
+              <h3><b>01</b> User research</h3>
+              <p>Remote Zoom interviews with captains across Pakistan, Egypt, KSA and UAE, grouped by how long they had been driving with Careem.</p>
+            </header>
+            <ol class="tenure">
+              <li class="tenure-item">
+                <div class="tenure-marker" aria-hidden="true"></div>
+                <p class="tenure-name"><b>Group Novice</b> <span>1–3 months</span></p>
+                <figure class="shot tone-1 shot-person">
+              <img src="assets/careem/novice.png" alt="Illustration of a captain in the Novice group">
+              <span class="shot-label">Add image: Group Novice</span>
+            </figure>
+              </li>
+              <li class="tenure-item">
+                <div class="tenure-marker" aria-hidden="true"></div>
+                <p class="tenure-name"><b>Group Midway</b> <span>3–6 months</span></p>
+                <figure class="shot tone-2 shot-person">
+              <img src="assets/careem/midway.png" alt="Illustration of a captain in the Midway group">
+              <span class="shot-label">Add image: Group Midway</span>
+            </figure>
+              </li>
+              <li class="tenure-item">
+                <div class="tenure-marker" aria-hidden="true"></div>
+                <p class="tenure-name"><b>Group Veterans</b> <span>Over 1 year</span></p>
+                <figure class="shot tone-3 shot-person">
+              <img src="assets/careem/veterans.png" alt="Illustration of a captain in the Veterans group">
+              <span class="shot-label">Add image: Group Veterans</span>
+            </figure>
+              </li>
+            </ol>
+            <div class="quote-panel">
+              <blockquote>
+                <p>“I was not even aware that Careem had an incentive program.”</p>
+                <footer>Captain interview</footer>
+              </blockquote>
+              <p class="quote-note">Captains also doubted that incentives were available in their region, and felt the KPIs were nearly unachievable.</p>
+            </div>
+          </section>
+
+          <section class="step" id="insights">
+            <header class="step-head">
+              <h3><b>02</b> Insights</h3>
+            </header>
+            <ol class="insight-list">
+              <li><b>01</b><p>No progress tracker, so captains can’t measure their performance.</p></li>
+              <li><b>02</b><p>Incentives vary by location, captain, and car type, but this isn’t communicated.</p></li>
+              <li><b>03</b><p>Too many unachievable milestones and KPIs.</p></li>
+              <li><b>04</b><p>Qualification criteria are unclear.</p></li>
+            </ol>
+          </section>
+
+          <!-- Goal: no number and no entry in the left list; it sits between Insights and Gamification -->
+          <section class="step goal" id="goal" aria-labelledby="goal-label">
+            <h3 id="goal-label">Goal:</h3>
+            <p class="goal-line">Educate. Inform. <span>Motivate.</span></p>
+          </section>
+
+          <section class="step" id="gamification">
+            <header class="step-head">
+              <h3><b>03</b> Gamification</h3>
+              <p>In our first iteration, we included the element of gamification in our design. Users would now be motivated by the visual progress upon each ride that was taken.</p>
+            </header>
+            <figure class="shot tone-4">
+              <img src="assets/careem/gamification.png" alt="The first, gamified iteration of the incentives screens">
+              <span class="shot-label">Add image: Gamification iteration</span>
+            </figure>
+            <div class="callout">
+              <p class="callout-label">What didn’t work</p>
+              <p>Captains who don’t play games on their phones became more confused, so the team went back to the drawing board.</p>
+            </div>
+          </section>
+
+          <section class="step" id="exploration">
+            <header class="step-head">
+              <h3><b>04</b> Exploration</h3>
+              <p>I reused existing design system components with minor changes and the same colours. Three options went through feedback cycles with PMs, designers, developers, and stakeholders before one was chosen.</p>
+            </header>
+            <figure class="shot tone-1">
+              <img src="assets/careem/exploration.png" alt="The three design options that were explored">
+              <span class="shot-label">Add image: Exploration options</span>
+            </figure>
+          </section>
+
+          <section class="step" id="final-design">
+            <header class="step-head">
+              <h3><b>05</b> Final design</h3>
+              <p>The chosen design.</p>
+            </header>
+            <figure class="shot tone-2">
+              <img src="assets/careem/final-design.png" alt="The final incentives screens">
+              <span class="shot-label">Add image: Final design</span>
+            </figure>
+          </section>
+
+          <section class="step" id="project-learnings">
+            <header class="step-head">
+              <h3><b>06</b> Project learnings</h3>
+            </header>
+            <dl class="learnings">
+              <div><dt>Simplicity</dt><dd>Removing clutter made the design clearer.</dd></div>
+              <div><dt>Usability over looks</dt><dd>The gamified design looked good, but captains didn’t understand it.</dd></div>
+            </dl>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXT PROJECT -->
+    <section class="next-project" aria-labelledby="next-project">
+      <h2 class="divider" id="next-project"><span><b>04</b> Next project</span></h2>
+      <!-- Replace href="#" with the Blocking Experience page when it exists -->
+      <a class="card" href="#">
+        <div class="card-media tone-3"><img src="assets/careem-blocking.jpg" alt="Careem Captain blocking experience screens"></div>
+        <div class="card-meta">
+          <div><h3>Careem Captain: Blocking Experience</h3><p>UI/UX &middot; UX Strategy &middot; Mobile App</p></div>
+          <span class="arrow-button" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg></span>
+        </div>
+      </a>
+    </section>
+
+  </main>
+
+  <!-- CONTACT + FOOTER -->
+  <div class="contact-wrap">
+    <footer class="contact" id="contact">
+      <p class="label"><b>05</b> Contact</p>
+      <h2>Let’s build something<br><em>everyone</em> can use.</h2>
+      <div class="contact-row">
+        <a class="email" href="mailto:maheen.rq@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          maheen.rq@gmail.com
+        </a>
+        <a class="button button-light" href="mailto:maheen.rq@gmail.com">
+          Start a conversation
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M6 6v2h8.59L5 17.59 6.41 19 16 9.41V18h2V6z"/></svg>
+        </a>
+      </div>
+      <div class="footer-row">
+        <p>&copy; 2026 Maheen Riaz Qureshi</p>
+        <nav aria-label="Footer">
+          <a href="work.html">Work</a>
+          <a href="illustrations.html">Illustrations</a>
+          <a href="resume.html">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="to-top" href="#main">Back to top
+          <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="m4 12 1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="case-study.js"></script>
+</body>
+</html>
